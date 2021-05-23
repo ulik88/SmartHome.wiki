@@ -3,7 +3,7 @@
 [flutter dev](https://flutter.dev/docs/get-started/install)
 [latest release](https://flutter.dev/docs/development/tools/sdk/releases)
 
-### 1. Extract the zip file and place the contained flutter in the desired installation location for the Flutter SDK (for example, C:\src\flutter).
+### 2. Extract the zip file and place the contained flutter in the desired installation location for the Flutter SDK (for example, C:\src\flutter).
 
 No special characters like "C:\src\flutter_windows_2.0.3-stable (3)\flutter"
 
